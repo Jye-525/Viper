@@ -1,0 +1,8 @@
+numpy
+tensorflow
+horovod
+redis
+pyyaml
+mpi4py
+nvtx
+scikit-learn

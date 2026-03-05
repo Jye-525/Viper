@@ -1,0 +1,7 @@
+producer:
+  start_proc: 0
+  nprocs: 1
+
+consumer:
+  start_proc: 1
+  nprocs: 1
